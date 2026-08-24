@@ -3,6 +3,6 @@ import { defineConfig } from "vite";
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: "/csca-proposal/",
+  base: "/csca-explainer/",
   plugins: [react()],
 });

@@ -2,6 +2,7 @@
   "name": "csca-explainer",
   "private": true,
   "version": "0.0.0",
+  "homepage": "csca-explainer",
   "type": "module",
   "scripts": {
     "dev": "vite",
